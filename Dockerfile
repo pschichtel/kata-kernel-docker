@@ -6,7 +6,7 @@ RUN apt install -y build-essential git curl flex bison libelf-dev bc
 WORKDIR /work
 
 ARG KATA_VERSION='4.5.0'
-ARG KERNEL_VERSION='7.3.10
+ARG KERNEL_VERSION='7.3.10'
 
 ENV KATA_DIR="kata"
 ENV BUILD_DIR="${KATA_DIR}/tools/packaging/kernel"
